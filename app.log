@@ -1,0 +1,27 @@
+2026-05-10 23:40:57,290 - INFO - Database connection established
+2026-05-10 23:44:25,122 - INFO - Database connection established
+2026-05-10 23:47:49,229 - INFO - Database connection established
+2026-05-10 23:47:50,383 - INFO - Database connection established
+2026-05-10 23:48:06,739 - INFO - Database connection established
+2026-05-10 23:49:15,122 - INFO - Database connection established
+2026-05-10 23:49:37,877 - INFO - Database connection established
+2026-05-10 23:49:57,832 - INFO - Database connection established
+2026-05-10 23:50:28,187 - INFO - Database connection established
+2026-05-10 23:51:46,032 - INFO - Database connection established
+2026-05-10 23:52:06,984 - INFO - Database connection established
+2026-05-10 23:52:52,164 - INFO - GET /payments/count
+2026-05-10 23:52:52,164 - INFO - Counting payments
+2026-05-10 23:52:52,535 - INFO - Database connection closed
+2026-05-10 23:54:49,058 - INFO - GET /overall_counts
+2026-05-10 23:54:49,058 - INFO - Starting concurrent tasks
+2026-05-10 23:54:49,058 - INFO - Counting customers
+2026-05-10 23:54:49,077 - INFO - Counting orders
+2026-05-10 23:54:49,082 - INFO - Counting products
+2026-05-10 23:54:49,091 - INFO - Counting employees
+2026-05-10 23:54:49,094 - INFO - Counting offices
+2026-05-10 23:54:49,096 - INFO - Counting payments
+2026-05-10 23:54:49,097 - INFO - Counting orderdetails
+2026-05-10 23:54:49,102 - INFO - Counting productlines
+2026-05-10 23:54:49,107 - INFO - All concurrent tasks completed
+2026-05-10 23:54:49,107 - INFO - /overall_counts completed in 0.0487 seconds
+2026-05-10 23:54:49,109 - INFO - Database connection closed
